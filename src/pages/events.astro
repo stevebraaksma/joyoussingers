@@ -41,11 +41,32 @@ const metadata = {
     />
   </Fragment>
 
-
   <Features4 id="features" title="Events" tagline="" columns={2} />
   <!-- subtitle="We are now Rehearsing for our Holiday Concerts. Join us today and SING OUT." -->
 
   <EventsPlaceholder />
+
+  <!-- Content Widget **************** -->
+  <Content
+    isReversed
+    items={[
+      {
+        title: 'Joyful Sounds, An Afternoon of Holiday Favorites',
+        description: 'Sunday, December 13th, Lyndon Baptist Church, 2:00pm',
+        icon: 'tabler:wand',
+      },
+    ]}
+    image={{
+      src: '~/assets/images/holiday-concert-pdf-2026.jpg',
+      alt: 'Joyous Singers in Concert',
+      aspectRatio: undefined,
+      class: '!aspect-auto',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Past Events, Fall 2026</h3>
+    </Fragment>
+  </Content>
 
   <Content
     items={[
